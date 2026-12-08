@@ -1,6 +1,6 @@
 :warning: This plugin is almost entirely vibecoded. Take its results with a grain of salt as it is not extensively tested.
 
-<img width="2800" height="1360" alt="image" src="https://github.com/user-attachments/assets/eb18ec59-ec5f-4617-a4fe-ea8a84ef504d" />
+<img width="1785" height="1180" alt="Studentweb Pro's toolbar popup with default institution, login method and grade average" src=".github/screenshot.png" />
 
 
 # Studentweb Pro
