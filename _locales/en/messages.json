@@ -98,17 +98,6 @@
       }
     }
   },
-  "avgOther": {
-    "message": "$ONE$ courses without a letter grade (pass/fail or not passed) aren't counted.",
-    "placeholders": {
-      "one": {
-        "content": "$1"
-      }
-    }
-  },
-  "avgRule": {
-    "message": "Weighted by credits: A = 5, B = 4, C = 3, D = 2, E = 1. For a retaken course, only the best grade counts. Calculated by Studentweb Pro, not by StudentWeb."
-  },
   "avgButton": {
     "message": "Update"
   },

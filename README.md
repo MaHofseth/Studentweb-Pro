@@ -8,7 +8,7 @@ Firefox and Chrome extension for adding quality of life features to Studentweb [
 
 - Choose a default institution for Studentweb and Feide.
 - Choose a default login method on Studentweb and Feide.
-- Calculates average grade based on information in [StudentWebs resultater page] (https://fsweb.no/studentweb/resultater.jsf) 
+- Calculates your grade average from [StudentWeb's results page](https://fsweb.no/studentweb/resultater.jsf) and shows it in the popup.
 - Runs in Firefox and Chrome.
 - English or Norwegian, following the browser's language.
 - Light or dark popup (Auto, Light or Dark), following the system by default.

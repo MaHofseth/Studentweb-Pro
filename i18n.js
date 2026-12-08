@@ -2,7 +2,7 @@
 // uses the browser's language through the i18n API; "en" or "nb" read that
 // language's _locales/<lang>/messages.json directly, since browsers don't let
 // an extension override its language.
-// Used by the popup (options.js) and the results page (results.js).
+// Used by the popup (options.js).
 const LANGUAGES = ["auto", "en", "nb"];
 
 async function loadTranslator() {

@@ -98,17 +98,6 @@
       }
     }
   },
-  "avgOther": {
-    "message": "$ONE$ emner uten bokstavkarakter (bestått/ikke bestått eller ikke bestått ennå) telles ikke med.",
-    "placeholders": {
-      "one": {
-        "content": "$1"
-      }
-    }
-  },
-  "avgRule": {
-    "message": "Vektet etter studiepoeng: A = 5, B = 4, C = 3, D = 2, E = 1. Ved forbedring teller bare den beste karakteren. Beregnet av Studentweb Pro, ikke av StudentWeb."
-  },
   "avgButton": {
     "message": "Oppdater"
   },
